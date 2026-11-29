@@ -1,3 +1,28 @@
+Customers in both categories
+Tuesday. Marketing tests a bundle offer of accessories and clothing.
+
+Tables you can use:
+
+Sales.Customers: CustomerID, FirstName
+
+Sales.Orders: CustomerID, ProductID
+
+Sales.Products: ProductID, Category
+
+Your task:
+
+Return CustomerID, FirstName.
+
+Keep only the customers with at least one Accessories order and at least one Clothing order.
+
+Show each customer once.
+
+Sort by CustomerID.
+
+Note: when you combine two queries, sort by the column as the first SELECT writes it, for example c.CustomerID.
+
+########################################################################################
+
 SELECT
     c.CustomerID,
     c.FirstName
