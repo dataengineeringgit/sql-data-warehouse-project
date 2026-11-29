@@ -1,3 +1,23 @@
+Monday. Marketing plans a campaign for the customers who score well within their own country.
+
+Tables you can use:
+
+Sales.Customers: CustomerID, FirstName, Country, Score
+
+Your task:
+
+Return CustomerID, FirstName, Country, Score, CountryAvgScore, ScorePosition.
+
+CountryAvgScore: the average score in the customer's country, rounded to 2 decimals. A missing score does not count in it.
+
+ScorePosition: 'Above average' when the score is at or above CountryAvgScore, and 'Below average' when it is lower.
+
+A customer without a score gets 'No score'.
+
+Sort by Country, then by CustomerID.
+
+##########################################################################################
+
 SELECT
     CustomerID,
     FirstName,
